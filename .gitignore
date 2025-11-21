@@ -1,0 +1,43 @@
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pdb
+*.egg-info/
+*.log
+
+# ---- Entorno virtual ----
+venv/
+env/
+.venv/
+
+# ---- Configuración local ----
+.env
+*.sqlite3
+instance/
+
+# ---- Archivos de compilación ----
+build/
+dist/
+*.egg/
+pip-wheel-metadata/
+
+# ---- Editor/IDE ----
+.vscode/
+.idea/
+
+# ---- Sistema operativo ----
+.DS_Store
+Thumbs.db
+
+# ---- Docker ----
+__pycache__/
+*.pid
+*.sock
+
+# ---- PyCharm ----
+*.iml
+
+# ---- Cache ----
+.cache/
